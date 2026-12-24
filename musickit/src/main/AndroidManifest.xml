@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Light SDK UI includes a scanner. Jukebox only signs in through Chromium. -->
+    <uses-permission android:name="android.permission.CAMERA" tools:node="remove" />
+    <uses-feature android:name="android.hardware.camera" tools:node="remove" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- The tick under a finger on the search keyboard. -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Settings › Colors: lifts LightOS's grayscale filter while the tool is on screen. Granted over adb:
+         adb shell pm grant io.github.sevgjan.jukebox android.permission.WRITE_SECURE_SETTINGS -->
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+
+    <application>
+        <!-- Hands this module the application context at process start. -->
+        <provider
+            android:name="io.github.sevgjan.jukebox.musickit.MusicKitInit"
+            android:authorities="${applicationId}.musickit-init"
+            android:exported="false" />
+
+        <!-- Keeps playback alive with the screen off; publishes the MediaSession LightOS shows. -->
+        <service
+            android:name="io.github.sevgjan.jukebox.musickit.PlaybackService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+    </application>
+</manifest>
