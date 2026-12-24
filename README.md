@@ -2,9 +2,11 @@
 
 An Apple Music player for the Light Phone III. Browse albums and playlists, search with a swipe keyboard, and control playback with the screen off.
 
-| Albums | Now playing | Up next |
-| --- | --- | --- |
-| ![Albums with a mini player](docs/screenshots/library.png) | ![Track details and playback controls](docs/screenshots/player.png) | ![Current track and queue](docs/screenshots/queue.png) |
+<p align="center">
+  <img src="docs/screenshots/library.png" width="240" alt="Albums with a mini player">
+  <img src="docs/screenshots/player.png" width="240" alt="Track details and playback controls">
+  <img src="docs/screenshots/queue.png" width="240" alt="Current track and queue">
+</p>
 
 Captured in the Light Phone III simulator with fictional artists, albums and tracks.
 
