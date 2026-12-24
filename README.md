@@ -74,3 +74,7 @@ The client stores sign-in tokens on the phone and sends them to Apple for music 
 ## License
 
 The [MIT license](LICENSE) covers Jukebox's original code. See [third-party notices](THIRD_PARTY_NOTICES.md) for dependencies. Jukebox is an independent project, unaffiliated with Apple or Light. It is outside the Light Tool Library.
+
+---
+
+More tools for the Light Phone III: [lp3.sevgjan.dev](https://lp3.sevgjan.dev)
